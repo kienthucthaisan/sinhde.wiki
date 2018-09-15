@@ -1,4 +1,4 @@
-**Một trong những việc quan trọng nhất khi mang thai chính là lựa chọn địa chỉ khám thai định kỳ tốt và an toàn. Có thể bạn chưa biết, việc khám thai nhiều và tiếp xúc của thai với một số may móc có thể ảnh hưởng không tốt. Vậy khám thai định kỳ ở đâu tốt tại Hà Nội hiện nay?**
+**Một trong những việc quan trọng nhất khi mang thai chính là lựa chọn địa chỉ khám thai định kỳ tốt và an toàn. Có thể bạn chưa biết, việc khám thai nhiều và tiếp xúc của thai với một số may móc có thể ảnh hưởng không tốt. Vậy [khám thai và sinh con ở đâu tốt](http://sanphukhoa.info.vn/kham-thai-tron-goi-o-dau-tot-tai-ha-noi/) tại Hà Nội hiện nay?**
 ![](http://sanphukhoa.info.vn/wp-content/uploads/2018/08/kham-thai-lan-dau-o-tuan-thu-may-cua-thai-ky-2-min.jpg)
 ## Tầm quan trọng của khám thai định kỳ
 
