@@ -6,7 +6,7 @@ Khám thai là việc vô cùng quan trọng, từ những tháng đầu, mẹ c
 
 Chình vì tầm quan trọng đó mà khám thai định kỳ cần được làm tại cơ sở khám chữa bệnh uy tín, nơi có đội ngũ bác sỹ kinh nghiệm và máy móc hạ tầng hiện đại.
 
-_**>> Xem thêm:** khám thai nhiều có tốt không?_
+_**>> Xem thêm:** [khám thai nhiều có tốt không](http://sanphukhoa.info.vn/kham-thai-nhieu-co-tot-khong/)?_
 
 ![](http://sanphukhoa.info.vn/wp-content/uploads/2018/08/kham-thai-lan-dau-o-tuan-thu-may-cua-thai-ky-3-min.jpg)
 ## Khám thai ở đâu tốt? Top 2 địa chỉ bệnh viện công khám thai tốt nhất hiện nay
