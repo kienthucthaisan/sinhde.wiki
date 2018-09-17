@@ -45,6 +45,6 @@ Khi mang thai mẹ cần đặc biệt chú ý đến thói quen sinh hoạt hà
 
 Khi mang thai, cơ thể mẹ rất nhạy cảm cùng với những thay đổi về nội tiết tố nên mẹ rất nhạy cảm. Những thói quen hàng ngày có thể gây tổn hại trực tiếp đến mẹ và em bé ngay từ khi còn ở trong bụng. Những thói quen bạn phải từ bỏ khi mang thai như: hút thuốc, uống rượu bia, vận động mạnh như chạy bộ, tắm bồn hoặc xông hơi quá nóng.
 
-Trên đây là những điều mẹ bầu lưu ý khi mang thai nhất là trong 3 tháng đầu. Nếu mẹ bầu có thời gian nên tìm hiểu thêm các tài liệu khi mang thai, tham gia lớp học tiền sản và lựa chọn địa chỉ khám thai và sinh con tốt. Bạn có thể tìm hiểu địa chỉ khám thai và sinh con tốt Hà Nội [tại ĐÂY](https://github.com/kienthucthaisan/sinhde/wiki/Lua-chon-kham-thai-va-sinh-con-o-dau-Ha-Noi	https://github.com/kienthucthaisan/sinhde/wiki/Lua-chon-kham-thai-va-sinh-con-o-dau-Ha-Noi).
+Trên đây là những điều mẹ bầu lưu ý khi mang thai nhất là trong 3 tháng đầu. Nếu mẹ bầu có thời gian nên tìm hiểu thêm các tài liệu khi mang thai, tham gia lớp học tiền sản và lựa chọn địa chỉ khám thai và sinh con tốt. Bạn có thể tìm hiểu địa chỉ khám thai và sinh con tốt Hà Nội tại: https://github.com/kienthucthaisan/sinhde/wiki/Lua-chon-kham-thai-va-sinh-con-o-dau-Ha-Noi.
 
 **_>> Nguồn: [https://kienthucthaisan.quip.com/Eal2AClvDdVm](https://kienthucthaisan.quip.com/Eal2AClvDdVm)_**
