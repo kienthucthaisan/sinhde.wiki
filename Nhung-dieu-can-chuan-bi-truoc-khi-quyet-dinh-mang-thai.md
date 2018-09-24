@@ -7,7 +7,7 @@
 Ngay từ khi mang thai, sẽ tốn thêm khá nhiều khoản như mua sữa, thực phẩm, trang thiết bị, chi phí khám thai và sinh đẻ… Vì vậy, bạn cần chủ động về kinh tế và có nguồn thu nhập ổn định hoặc phải dư ra 1 khoản dư dả là tốt nhất.
  Bên cạnh đó, cần có kế hoạch chi tiêu rõ ràng, lên bảng thu chi để dễ dàng cân đối cũng như để phòng phát sinh thêm.
 
-_ >> **Xem thêm**: [bảng giá sinh con](http://sanphukhoa.info.vn/dich-vu-thai-san/)._
+_>> **Xem thêm**: [bảng giá sinh con](http://sanphukhoa.info.vn/dich-vu-thai-san/)._
 
 ### Trang bị kiến thức mang thai cần thiết
 
@@ -17,7 +17,7 @@ Quá trình mang thai được chia là 3 giai đoạn và được gọi là Ta
 
 Trẻ sơ sinh có cách chăm sóc và chế độ sinh hoạt rất đặc biệt. Vì thế để tránh ảnh hưởng đến con bạn cần tạo cho con một không gian riêng: sạch sẽ, tạo cảm giác ấm cúng, và đặc biệt là phải thật yên tĩnh. Không những thế cần có những vật dụng, đồ dùng riêng như tủ đồ, nôi, đồ chơi… Và cần chú ý đến những yếu tố có thể gây nguy hiểm cho mẹ và bé: sàn trơn trượt, cạnh bàn….
 
-_ >> **Tìm hiểu thêm**: [mang thai 3 tháng đầu uống sữa gì](mang thai 3 tháng đầu uống sữa gì (http://sanphukhoa.info.vn/mang-thai-3-thang-dau-nen-uong-sua-gi/))?_
+_ >> **Tìm hiểu thêm**: [mang thai 3 tháng đầu uống sữa gì](http://sanphukhoa.info.vn/mang-thai-3-thang-dau-nen-uong-sua-gi/)?_
 
 ### Lên kế hoạch nghỉ dưỡng và chăm sóc hợp lý cho mẹ và bé
 
