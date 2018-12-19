@@ -5,7 +5,7 @@ Tiểu đường thai kỳ (tên tiếng Anh: Gestational Diabetes) là bệnh l
 
 Đa số tiểu đường thai kỳ sẽ tự hết, đường huyết sau khi sinh sẽ dần quay trở lại mức ổn định tuy nhiên không ít các trường hợp tiểu đường tiến triển sang tuyp 2 khiến mẹ phải chung sống với căn bệnh này. Tuy nhiên, tình trạng này chỉ xảy ra khi mẹ không được điều trị tiểu đường trong thai kỳ, nếu được kiểm soát tốt tiểu đường khi mang thai không gây hại cho em bé và cũng sẽ tự khỏi sau khi sinh.
 
-Để kiểm soát các bệnh lý trong thai kỳ trong đó có tiểu đường thai kỳ hay các bênh lây truyền liên quan đến nhiễm sắc thể khác như hội chứng down, edwards... và các xét nghiệm khác để đảm bảo sinh con khỏe mạnh lành lặn, bạn có thể tìm hiểu về dịch vụ thai sản trọn gói tại bệnh viện Thu Cúc bao gồm các dich vụ khám thai định kỳ, các xét nghiệm cần thiết, lớp học tiền sản miễn phí và dịch vụ áp da sau sinh.
+Để kiểm soát các bệnh lý trong thai kỳ trong đó có tiểu đường thai kỳ hay các bênh lây truyền liên quan đến nhiễm sắc thể khác như hội chứng down, edwards... và các xét nghiệm khác để đảm bảo sinh con khỏe mạnh lành lặn, bạn có thể tìm hiểu về [dịch vụ thai sản trọn gói](https://sanphukhoa.info.vn/dich-vu-thai-san/) tại bệnh viện Thu Cúc bao gồm các dich vụ khám thai định kỳ, các xét nghiệm cần thiết, lớp học tiền sản miễn phí và dịch vụ áp da sau sinh.
 ![](https://sanphukhoa.info.vn/wp-content/uploads/2018/10/tieu-duong-thai-ky1.jpg)
 ## Đối tượng dễ bị tiểu đường thai kỳ
 * Những mẹ bầu ngoài 30 tuổi
