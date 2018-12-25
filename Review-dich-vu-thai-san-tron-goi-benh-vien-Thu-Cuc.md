@@ -1,0 +1,32 @@
+**Dịch vụ thai sản trọn gói đang được sự quan tâm và lựa chọn của rất nhiều người. Khi đăng ký thai sản trọn gói, mẹ và gia đình có thể hoàn toàn yên tâm từ khâu khám thai, xét nghiệm cho đến khi sinh em bé. Cùng tìm hiểu về dịch vụ thai sản trọn gói tại Bệnh viện Thu Cúc, địa chỉ sinh con rất được lòng chị em và đang hot trên các trang báo, mạng xã hội, diễn đàn lớn.**
+![](http://sanphukhoa.info.vn/wp-content/uploads/2018/06/dich-vu-de-tron-goi-thu-cuc-6-500x333.jpg)
+Nhiều mẹ đã sinh đẻ ở Thu Cúc nhận xét việc trải nghiệm sinh con ở Thu Cúc nhanh chóng và nhẹ tựa lông hồng. Đi sinh con chưa bao giờ sướng như thế, mẹ vừa được trải nghiệm dịch vụ sinh con hoàn hảo bởi ê kíp đội ngũ bác sĩ chuyên môn, thiết bị máy móc hiện đại vừa được tiếp đón ân cần chu đáo trong môi trường bệnh viện khách sạn sang trọng và sạch sẽ. Cùng tìm hiểu những ưu điểm khi **đăng ký thai sản trọn gói ở bệnh viện Thu Cúc**.
+
+* Dịch vụ thai sản trọn gói sẽ giúp mẹ bầu không phải lo từ A-Z nhất là với những mẹ mới mang thai lần đầu, còn chưa có kinh nghiệm trong việc mang thai và sinh con còn nhiều bỡ ngỡ và lo lắng. Nhiều nghiên cứu chỉ ra rằng, mẹ bầu mang thai lần đầu nếu không được quan tâm, chăm sóc dễ dẫn đến chứng stress, trầm cảm khi sinh và khi mang thai. Với dịch vụ thai sản trọn gói, mẹ sẽ được thăm khám, xét nghiệm, kiểm tra sức khỏe toàn diện và được quan tâm đưa ra lời khuyên trong suốt thời gian này.
+* Sinh con không lo về giá: Chi phí sinh con ở Thu Cúc so với mặt bằng chung là rất hợp lý, bảng giá công khai, nhiều chương trình ưu đãi và có áp dụng bảo hiểm. Chi phí thai sản trọn gói đã bao gồm toàn bộ chi phí mà không lo phát sinh thêm bất kỳ gì vì thế dù sinh thường hay sinh mổ các mẹ cũng hãy cứ yên tâm nhé.
+_>> **Có thể bạn quan tâm**: [chi phí sinh mổ có bảo hiểm](https://sanphukhoa.info.vn/kinh-nghiem-va-chi-phi-sinh-mo-co-bao-hiem/)_
+![](https://sanphukhoa.info.vn/wp-content/uploads/2018/09/uu-dai-khuyen-mai-thai-san-tron-goi-thang-10-2018-benh-vien-dkqt-thu-cuc-1.jpg)
+* Không chỉ mẹ mà bố và người thân còn được trải nghiệm môi trường bệnh viện khách sạn chuyên nghiệp, sạch sẽ. Hơn thế nữa, khi đăng ký thai sản trọn gói mẹ sẽ được tặng kèm 1 bộ ảnh trong suốt quá trình mang thai và sinh con, giúp gia đình lưu giữ những khoảnh khắc đẹp và xúc động nhất trong cuộc đời này. Giúp gắn kết tình mẫu tử và khi lớn bé sẽ hiểu được tình thương vô bờ bến của bố và mẹ dành cho mình.
+* Đội ngũ bác sĩ sản có chuyên môn quốc tế gồm các bác sĩ viện lớn ở Việt Nam và bác sĩ có kinh nghiệm người Cu Ba, từng nhiều năm đỡ đẻ những ca khó.
+* [Các mốc khám thai quan trọng](https://sanphukhoa.info.vn/nhung-moc-kham-thai-san-quan-trong/) theo tính theo tuần qua các giai đoạn rõ ràng, mỗi lần khám thai sẽ có nội dung thăm khám xét nghiệm cụ thể một cách bài bản khoa học, phát hiện kịp thời những vấn đề của mẹ và thai nhi, giúp bé sinh ra khỏe mạnh an toàn.
+* [Lớp học tiền sản miễn phí](https://sanphukhoa.info.vn/lop-hoc-tien-san-thai-nghen-an-toan-an-tam-vuot-can/) cho mẹ và cả bố để chuẩn bị tâm lý cũng như những thức cần thiết nhất khi mang thai, sinh em bé và cách chăm sóc cho em bé sau này.
+
+Tâm lý thoải mái cũng là ưu điểm của những mẹ đã từng sinh con tại Thu Cúc chia sẻ. Trái ngược với suy nghĩ hoang mang, lo lắng khi sinh con ở viện công, mẹ bầu lựa chọn sinh tại Thu Cúc luôn có được tâm lý thoải mái nhờ không có áp lực từ các yếu tố khách quan, luôn được quan tâm săn sóc của đội ngũ bác sĩ y tá, bố và gia đình cũng được biết cách để động viên mẹ tránh tâm lý bất an, suy tư nhiều dẫn đến mất ngủ stress trầm cảm.
+Ngoài ra, gói thai sản trọn gói tại Thu Cúc còn combo đi kèm nhiều dịch vụ như tắm em bé, da kề da, [chăm sóc sau sinh](https://sanphukhoa.info.vn/cham-soc-sau-sinh/), thăm khám và lưu viện tùy vào trường hợp mẹ sinh thường hay sinh mổ nữa.
+Ý kiến của những mẹ đã trải nghiệm sinh con tại Thu Cúc
+
+Mẹ mé Thiên An, Bắc Ninh chia sẻ: "Sinh con lần đầu, mình có nhiều mối lo không tên dằn vặt bản thân. Em nghe nói nhiều trường hợp thuận theo tự nhiên để đến khi sinh con khó khăn, còn không ít em bé sinh ra bị dị tật bẩm sinh. Chính vì thế, em đã tìm hiểu về [dịch vụ thai sản trọn gói](https://sanphukhoa.info.vn/dich-vu-thai-san/) tại bệnh viện Thu Cúc sau khi tìm hiểu kỹ càng qua các diễn đàn và người quen. Cảm nhận đầu tiên khi đến thăm khám thai ở Thu Cúc là sự đón tiếp nồng nhiệt của điều dưỡng, bác sĩ tại đây và đặc biệt là không gian sang trọng nhưng vô cùng ấm cúng khác hẳn với suy nghĩ ban đầu của mình và những bất cấp mọi người thường nói về việc khám thai, sinh con ở bệnh viện công. Khi đến khám, bác sĩ đã lên lịch các mốc khám thai quan trọng và đầu mục nhưng xét nghiệm cần thiết rõ ràng. Bác sĩ cũng nói rõ tầm quan trọng của các xét nghiệm double test, triple test trong thai kỳ để phòng tránh các dị tật bẩm sinh cho con. Không chỉ có vậy, mình còn được đăng ký học tiền sản miễn phí và thêm các dịch vụ da kề da sau sinh, tắm cho bé. Nhờ có vậy mà mình sinh con rất nhanh và dễ dàng, nhìn em bé mũm mĩm cất tiếng khóc chào đời không chỉ mình mà bố em bé cũng không cầm được nước mắt. Lựa chọn dịch vụ sinh con ở Thu Cúc là một sự lựa chọn sáng suốt nhất trong cuộc đời của mình."
+
+_>> [Xét nghiệm double test có cần nhịn ăn không](https://sanphukhoa.info.vn/xet-nghiem-double-test-co-can-nhin-an-khong/)?_
+![](https://media.licdn.com/dms/image/C5112AQF4bdCzXn5Wbw/article-inline_image-shrink_400_744/0?e=1551312000&v=beta&t=Lf8YNSRqwQXO4GHkW9z4kDaMIwX5XJgKQ1A4ELDhauw)
+![](https://sanphukhoa.info.vn/wp-content/uploads/2018/05/lop-hoc-tien-san-thai-nghen-an-toan-an-tam-vuot-can-1.jpg)
+ý kiến của một mẹ đã có kinh nghiệm sinh con tại Thu Cúc, coi việc sinh con ở đây rất thoải mái và dễ dàng, không căng thẳng như nhiều người vẫn nghĩ.
+
+Những ưu đãi đặc biệt khi đăng ký sinh tại Thu Cúc trong tháng này
+
+* Giảm 20% cho khách hàng mua gói thai sản trong tháng 12 và đẻ trong tháng 12
+* Giảm 15% cho khách mua gói thai sản trong tháng 12 và dự sinh trong năm 2019
+* Giảm thêm 5% khi khách hàng đi từ 2 người trở lên mua gói thai sản
+_**Nguồn: https://sanphukhoa.info.vn**_
+
+_**Xem thêm: [Tìm hiểu về dịch vụ thai sản và sinh con trọn gói - Bệnh viện Thu Cúc](https://github.com/kienthucthaisan/sinhde/wiki/Tim-hieu-ve-dich-vu-thai-san-v%C3%A0-sinh-con-tron-goi)**_
