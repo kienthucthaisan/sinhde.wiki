@@ -34,3 +34,4 @@ Khi xuất hiện cơn đau, mẹ nên nằm nghiêng về phần hông không b
 Nếu cơn đau của mẹ quá sức chịu đựng và kéo dài, mẹ nên đến các cơ sở y tế để được thăm khám và có tư vấn cụ thể từ bác sĩ. Khi mẹ đăng ký [thai sản trọn gói](https://sanphukhoa.info.vn/dich-vu-thai-san/) tại bệnh viện ĐKQT Thu Cúc, mẹ sẽ được các bác sĩ theo dõi sát sao trong suốt thai kỳ. Các mốc khám thai của mẹ cũng đã được lên lịch sẵn. Nếu có bất cứ lo lắng hay thắc mắc gì mẹ cũng có thể hỏi ngay ý kiến các bác sĩ.
 
 Trên đây là những thông tin liên quan đến vấn đề đau hông khi mang thai. Hy vọng các mẹ bầu đã biết cách xử trí để làm giảm những cơn đau này. Nếu còn bất cứ thắc mắc nào vui lòng liên hệ bệnh viện ĐKQT Thu Cúc để được tư vấn miễn phí. Chúc mẹ sức khỏe thật tốt và có một thai kỳ khỏe mạnh, “mẹ tròn, con vuông”.
+Nguồn: https://kienthucthaisan.quora.com/Bi-dau-hong-khi-mang-thai-me-phai-lam-sao
