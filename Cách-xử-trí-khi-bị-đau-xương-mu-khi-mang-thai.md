@@ -3,13 +3,13 @@
 ## Nguyên nhân gây đau xương mu khi mang thai
 
 Hai bên xương chậu được kết nối bằng khớp xương mu ở phía trước, khớp có thể co dãn dưới sự hỗ trợ của hệ thống dây chằng, do đó khi dây chằng bị kéo căng sẽ gây đau vùng xương mu. Vùng xương mu giữ nhiệm vụ nâng đỡ toàn bộ phần phía trên của cơ thể nên khi mang thai, vùng xương chậu của mẹ bầu sẽ phải dãn hết mức để tạo điều kiện cho thai nhi phát triển cũng như phục vụ cho quá trình sinh nở về sau. Chính vì vậy, sự chịu đựng của xương chậu sẽ yếu hơn và dễ bị tổn thương hơn và các mẹ bầu sẽ cảm thấy mình bị đau nhức xương mu khi mang thai.
-
+![](https://sanphukhoa.info.vn/wp-content/uploads/2018/10/dau-xuong-mu-min-e1540448407706.jpg)
 Trong quá trình sinh hoạt, mẹ bầu vận động, vùng xương mu chịu áp lực cao cũng có thể khiến chị em bị đau xương mu khi mang thai và mức độ đau ngày càng nhiều khi mẹ bầu chuyển động mạnh hoặc khi tử cung càng lớn.
 
 Ngoài ra, khi cơ thể quá nặng nề do thai lớn cũng sẽ khiến cho cột sống của chị em phải chịu đựng quá mức dẫn đến tình trạng các khớp xương bị thoái hóa nặng hơn hoặc làm cho nhân nhầy thoát ra khỏi vị trí ban đầu, gây ra chứng thoái hóa khớp hoặc thoát vị đĩa đệm vùng chậu khiến cho vùng xương mu bị tổn thương và gây nên hiện tượng đau mu vùng kín khi mang thai.
 
 >> Tìm hiểu: [đẻ mổ con có thông minh không](https://sanphukhoa.info.vn/sinh-thuong-hay-sinh-mo-con-thong-minh-hon/)
-
+![](https://sanphukhoa.info.vn/wp-content/uploads/2018/10/dau-xuong-mu-1-min.jpg)
 ## Triệu chứng đau xương mu khi mang thai
 
 Dù là đau xương mu khi mang thai 3 tháng đầu hay đau mu vùng kín khi mang thai tháng cuối, những triệu chứng này sẽ ngày càng biểu hiện rõ khi thai lớn và thường chị em bị đau xương mu khi mang thai tháng thứ 7 trở đi. Mẹ bầu sẽ gặp phải những triệu chứng như:
@@ -24,7 +24,7 @@ Dù là đau xương mu khi mang thai 3 tháng đầu hay đau mu vùng kín khi
 * Đi lại khó khăn
 
 >> Xem thêm: [thai quay đầu bao lâu thì sinh](https://sanphukhoa.info.vn/thai-quay-dau-bao-lau-thi-sinh/)
-
+![](https://sanphukhoa.info.vn/wp-content/uploads/2018/10/MG_1057-1-min-e1540448524840.jpg)
 ### Cách giảm đau xương mu khi mang thai
 
 Để giảm đau xương mua và đau vùng kín khi mang thai 3 tháng đầu các mẹ bầu có thể thực hiện những phương pháp sau:
